@@ -1,0 +1,21 @@
+.parent{
+    background-color: aqua;
+    border: 3px solid black;
+}
+.c1{
+    float:left;
+    border: 3px solid black;
+}
+.cc1{
+    float:right;
+    width: 45%;
+    margin-top: 30px;
+}
+.cc2{
+    float:left;
+    width: 45%;
+    margin-top: 30px;
+}
+.fix{
+    clear:both;
+}
